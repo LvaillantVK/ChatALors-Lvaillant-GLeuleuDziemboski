@@ -1,0 +1,40 @@
+/* Composant BEM : .header */
+
+.header {
+  position: relative;
+  padding: var(--space-md) 0;
+  background-color: var(--color-bg);
+}
+
+.header--sticky {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  /* Ombre convertie en rem pour cohérence */
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.04); /* 0 2px 8px */
+}
+
+.header__logo,
+.header__nav {
+  display: flex;
+  align-items: center;
+}
+
+.header__brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.header__nav {
+  margin-left: auto;
+  gap: var(--space-md);
+}
+
+.header__link {
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+}
+
+.header__link--active {
+  background-color: var(--color-bg-alt);
+}

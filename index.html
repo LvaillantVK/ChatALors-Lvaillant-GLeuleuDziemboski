@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nom du projet</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Styles principaux (ne changez pas le chemin) -->
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body class="page page--home">
+    <!--
+      COMPOSANT HEADER
+      ================
+      💡 Source : components/header.html
+      Copier le contenu de ce fichier ici et adapter selon vos besoins
+    -->
+    <header class="header header--sticky">
+      <div class="header__logo">
+        <!-- Remplacez par votre logo / texte -->
+        <span class="header__brand">Nom du projet</span>
+      </div>
+      <nav class="header__nav">
+        <a href="index.html" class="header__link header__link--active"
+          >Accueil</a
+        >
+        <a href="pages/exemple-page.html" class="header__link">Exemple</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!--
+        COMPOSANT HERO
+        ==============
+        💡 Source : components/hero.html
+        Copier le contenu de ce fichier ici et adapter selon votre maquette
+      -->
+      <section class="hero">
+        <div class="hero__content container">
+          <h1 class="hero__title">
+            Titre principal (à remplacer par la maquette)
+          </h1>
+          <p class="hero__subtitle">
+            Texte d’introduction. Remplacez ce paragraphe par le contenu Figma.
+          </p>
+          <a href="#" class="button button--primary hero__cta">
+            Call to action
+          </a>
+        </div>
+      </section>
+
+      <!--
+        COMPOSANT CARD
+        ==============
+        💡 Source : components/card.html
+        Copier le contenu de ce fichier ici, puis dupliquer pour créer plusieurs cartes
+        Adapter le contenu de chaque carte (image, titre, texte, lien)
+      -->
+      <section class="cards-section">
+        <div class="container">
+          <h2 class="section-title">Section de cartes</h2>
+          <div class="cards-list">
+            <!-- Première carte (copiée depuis components/card.html) -->
+            <article class="card">
+              <img
+                src="assets/images/example.jpg"
+                alt="Alt image"
+                class="card__image"
+              />
+              <h3 class="card__title">Titre carte</h3>
+              <p class="card__text">
+                Texte de la carte. Déclinez selon votre maquette.
+              </p>
+              <a href="#" class="card__link">En savoir plus</a>
+            </article>
+
+            <!-- Dupliquez cette carte pour en créer d'autres avec du contenu différent -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--
+      COMPOSANT FOOTER
+      ================
+      💡 Source : components/footer.html
+      Copier le contenu de ce fichier ici et adapter selon vos besoins
+    -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">© 2026 – Votre nom</p>
+      </div>
+    </footer>
+
+    <!-- Script principal (facultatif) -->
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

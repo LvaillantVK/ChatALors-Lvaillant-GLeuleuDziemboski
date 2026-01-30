@@ -1,0 +1,40 @@
+/* Composant BEM : .card */
+
+.cards-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 768px) {
+  .cards-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.card {
+  background-color: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-lg);
+}
+
+.card__image {
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-md);
+}
+
+.card__title {
+  margin-bottom: var(--space-sm);
+  font-size: 1.1rem;
+}
+
+.card__text {
+  margin-bottom: var(--space-sm);
+  color: var(--color-text-muted);
+}
+
+.card__link {
+  font-weight: 500;
+  color: var(--color-primary);
+}
